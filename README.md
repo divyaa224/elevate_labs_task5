@@ -271,5 +271,5 @@ Successfully learned:
 
 # Author
 
-Sachin Singh
+Divya Chaudhary
 Heart Disease Prediction Project
